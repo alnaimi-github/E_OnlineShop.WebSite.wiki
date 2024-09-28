@@ -41,6 +41,9 @@ Welcome to the **Online Shopping Application** repository! This project is a com
 - **Sprint 7:** 🔗 Integrate external login (Facebook and Microsoft) and deploy to Azure cloud.
 - **Sprint 8:** 🧪 Finalize the application and perform testing.
 
+![Project organization chart (Community)](https://github.com/user-attachments/assets/5e6ea8f0-5fd0-4fb6-99f6-309e9f077db8)
+
+
 ---
 
 ### 📝 **2. Requirements**
